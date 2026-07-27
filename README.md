@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="./qa_bugs_random.gif" width="900" alt="QA bugs animation" />
+<img src="./qa_bugs_author.gif" width="900" alt="QA bugs animation by @benzilya" />
 
 ## 📊 Статистика
 ![](https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=4&hide_progress=true&username=benzilya)
