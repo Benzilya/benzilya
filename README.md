@@ -4,9 +4,9 @@
 
 **Mobile · Web · API · Automation · AI-assisted QA**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-5CE7FF?style=for-the-badge&logo=githubpages&logoColor=07111E)](https://benzilya.github.io/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-E99662?style=for-the-badge&logo=githubpages&logoColor=151111)](https://benzilya.github.io/)
 [![Telegram](https://img.shields.io/badge/@benzilya-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/benzilya)
-[![Email](https://img.shields.io/badge/EMAIL-9D79FF?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:hushrodak@yandex.ru)
+[![Email](https://img.shields.io/badge/EMAIL-BE6348?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:hushrodak@yandex.ru)
 
 </div>
 
@@ -49,13 +49,23 @@ QA-инженер с опытом тестирования мобильных и
 - **QA Studio / auto.ae / hiiire.com** — продуктовые стажировки, API, базы данных, микросервисы и документация.
 - **Freelance & pet projects** — frontend/web/mobile testing, gamedev, Codex и Claude Code для создания и проверки интерфейсов.
 
+## Избранные публичные проекты
+
+[![Публичные проекты — объём репозиториев и число коммитов](assets/projects.svg)](https://github.com/Benzilya?tab=repositories)
+
+Данные обновляются автоматически; кольца показывают долю размера каждого репозитория среди четырёх выбранных проектов.
+
+### SVG-темы для твоего GitHub-профиля
+
+[**Animated GitHub Profile SVG Themes**](https://github.com/Benzilya/github-profile-svg-themes) — пять анимированных тем (Lava, Champagne, Petrol, Midnight и Amethyst), MIT-лицензия, бесплатный генератор и инструкция по автоматическому обновлению. [Скачать шаблоны](https://github.com/Benzilya/github-profile-svg-themes/tree/main/themes).
+
 ## GitHub-статистика
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Benzilya&show_icons=true&hide_rank=true&theme=transparent&title_color=5CE7FF&icon_color=9D79FF&text_color=AEB8CB&border_color=253050)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Benzilya&show_icons=true&hide_rank=true&theme=transparent&title_color=E99662&icon_color=FFBF8F&text_color=D1B3A7&border_color=55312A)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Benzilya&layout=compact&theme=transparent&title_color=5CE7FF&text_color=AEB8CB&border_color=253050)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Benzilya&layout=compact&theme=transparent&title_color=E99662&text_color=D1B3A7&border_color=55312A)
 
 </div>
 
