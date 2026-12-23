@@ -28,21 +28,24 @@
 
 ## Stack
 
-- **API & Web:** Postman · Swagger · Chrome DevTools · Charles
-- **Mobile:** Android Studio · iOS / Android testing
-- **Data & workflow:** SQL · Git · GitLab
+- **API & Web:** Postman · Swagger · Chrome DevTools · Charles Proxy
+- **Mobile:** Android Studio · ADB · iOS / Android testing
+- **Data & Monitoring:** SQL · PostgreSQL · MySQL · Kafka · Sentry · Kibana
+- **Workflow:** Git · GitLab · Jira · Yandex Tracker
 - **Automation:** Playwright (developing skills)
 
 ## Experience
 
-Commercial QA practice across web, mobile and REST APIs:
+Commercial QA experience across web, mobile and REST APIs:
 
-- Functional, integration, smoke and regression testing; release verification.
-- Bug localization through network traffic, API responses, logs and database checks.
-- Clear reproduction steps, expected and actual results, test cases and checklists.
+- Functional, integration, smoke and regression testing.
+- Release verification across development and production environments.
+- Defect investigation using network traffic, API responses, logs and SQL.
+- Large-scale data validation and consistency checks between CMS and frontend.
+- Test design, checklists, test cases and reproducible bug reports.
 
 ## About
 
-QA engineer focused on reliable releases, practical testing and clear defect reporting. I build small public tools and practice automation to improve my everyday QA workflow.
+QA Engineer with an engineering background. I enjoy investigating complex defects, understanding how systems interact and helping teams release reliable products. I also build QA tools and develop my test automation skills.
 
-Based in Moscow · Remote-friendly.
+Based in Moscow · Open to remote work.
