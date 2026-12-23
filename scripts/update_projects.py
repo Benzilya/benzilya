@@ -1,5 +1,5 @@
 """Generate a public-repository project dashboard without any external service."""
-import argparse, json, os, pathlib, random, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import argparse, copy, json, os, pathlib, random, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 NS="http://www.w3.org/2000/svg"
 ET.register_namespace("",NS)
@@ -53,6 +53,25 @@ def render(repos,out,rng,theme,owner):
     ET.fromstring(data)
     # Write only a validated complete SVG, atomically.
     tmp=out.with_suffix(".tmp");tmp.write_bytes(data);tmp.replace(out)
+    mobile=copy.deepcopy(root)
+    mobile.set("width","502"); mobile.set("height","890"); mobile.set("viewBox","0 0 502 890")
+    panel=mobile.find("{"+NS+"}rect"); panel.set("width","500"); panel.set("height","888")
+    ambient=mobile.find("{"+NS+"}ellipse"); ambient.set("cx","380"); ambient.set("rx","235")
+    labels=mobile.findall("{"+NS+"}text")
+    labels[0].text="SELECTED WORK"; labels[0].set("font-size","17")
+    labels[1].set("x","473"); labels[1].text="04 PUBLIC REPOS"; labels[1].set("font-size","14")
+    mobile.find("{"+NS+"}line").set("x2","473")
+    labels[-2].set("y","855"); labels[-2].set("font-size","14"); labels[-2].text="Ring = repository size share, not skill"
+    labels[-1].set("x","473"); labels[-1].set("y","874"); labels[-1].set("font-size","12")
+    for i,g in enumerate(mobile.findall("{"+NS+"}g")):
+        x,y=(-459 if i%2 else 0),i*191-(191 if i>=2 else 0)
+        g.set("transform",f"translate({x} {y})")
+        for el,size,limit in zip(g.findall("{"+NS+"}text"),(15,29,20,17,18,18,12),(30,19,26,27,34,10,10)):
+            el.set("font-size",str(size)); el.text=shorten(el.text,limit)
+    mobile_data=ET.tostring(mobile,encoding="utf-8",xml_declaration=False)
+    ET.fromstring(mobile_data)
+    mobile_out=out.with_name(out.stem+"-mobile.svg")
+    tmp=mobile_out.with_suffix(".tmp"); tmp.write_bytes(mobile_data); tmp.replace(mobile_out)
     print("Selected:",", ".join(r["name"] for r in repos))
 def main():
     parser=argparse.ArgumentParser()

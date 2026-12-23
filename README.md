@@ -1,78 +1,48 @@
 <div align="center">
 
-# Илья Бабенко · QA Engineer
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero-desktop.svg" alt="Ilia Babenko — QA Engineer, web, mobile and REST API testing" width="960">
+</picture>
 
-**Mobile · Web · API · Automation · AI-assisted QA**
+**Web · Mobile · REST API · Manual QA**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-E99662?style=for-the-badge&logo=githubpages&logoColor=151111)](https://benzilya.github.io/)
-[![Telegram](https://img.shields.io/badge/@benzilya-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/benzilya)
-[![Email](https://img.shields.io/badge/EMAIL-BE6348?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:hushrodak@yandex.ru)
-
-</div>
-
-## Обо мне
-
-QA-инженер с опытом тестирования мобильных и web-продуктов, REST API и интеграций. Работаю с сетевым трафиком, логами, базами данных и тестовой документацией. Использую AI-инструменты и развиваю автоматизацию на Playwright и Cypress.
-
-- Около 2 лет совокупной QA-практики: коммерческие продукты, стажировки, фриланс и pet-проекты.
-- Тестировал iOS/Android-приложения, web-интерфейсы и международную версию Yango.
-- Нашёл баг, блокировавший работу Yandex Go на всех устройствах Huawei; оценочный масштаб — 5,24 млн пользователей.
-- Обнаружил ошибку, полностью блокировавшую регистрацию в иностранном аналоге Яндекс Go — Yango.
-- Есть опыт двух gamedev-проектов и создания каркасов сайтов через вайбкодинг с последующим тестированием.
-
-## Стек
-
-### API, web и mobile
-
-`Postman` `REST API` `HTTP/HTTPS` `Swagger` `Charles` `DevTools` `Android Studio` `Xcode` `ADB` `AppMetrica`
-
-### Данные, логи и интеграции
-
-`SQL` `PostgreSQL` `MySQL` `MongoDB` `Redis` `DBeaver` `Kafka` `Kibana` `Sentry` `Grafana` `Jaeger`
-
-### Автоматизация и разработка
-
-`Playwright` `Cypress` `Python` `JavaScript` `Git` `GitHub` `GitLab CI/CD` `Linux` `Bash`
-
-### AI-assisted QA
-
-`Codex` `Claude Code` `ChatGPT` `AI-агенты` `вайбкодинг` `тестирование результата`
-
-### Процессы
-
-`Test IT` `Яндекс Трекер` `Kaiten` `Miro` `Figma` `тест-кейсы` `чек-листы` `баг-репорты`
-
-## Опыт и проекты
-
-- **Yandex Go** — mobile QA, iOS/Android, Charles, AppMetrica, Android Studio, Xcode, логи и регресс.
-- **Oves Group** — web QA, smoke/functional/regression, REST API, DevTools и Charles.
-- **QA Studio / auto.ae / hiiire.com** — продуктовые стажировки, API, базы данных, микросервисы и документация.
-- **Freelance & pet projects** — frontend/web/mobile testing, gamedev, Codex и Claude Code для создания и проверки интерфейсов.
-
-## Избранные публичные проекты
-
-[![Публичные проекты — объём репозиториев и число коммитов](assets/projects.svg)](https://github.com/Benzilya?tab=repositories)
-
-Данные обновляются автоматически; кольца показывают долю размера каждого репозитория среди четырёх выбранных проектов.
-
-### SVG-темы для твоего GitHub-профиля
-
-[**Animated GitHub Profile SVG Themes**](https://github.com/Benzilya/github-profile-svg-themes) — пять анимированных тем (Lava, Champagne, Petrol, Midnight и Amethyst), MIT-лицензия, бесплатный генератор и инструкция по автоматическому обновлению. [Скачать шаблоны](https://github.com/Benzilya/github-profile-svg-themes/tree/main/themes).
-
-## GitHub-статистика
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Benzilya&show_icons=true&hide_rank=true&theme=transparent&title_color=E99662&icon_color=FFBF8F&text_color=D1B3A7&border_color=55312A)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Benzilya&layout=compact&theme=transparent&title_color=E99662&text_color=D1B3A7&border_color=55312A)
+[Portfolio](https://benzilya.github.io/) · [Telegram](https://t.me/benzilya) · [Email](mailto:hushrodak@yandex.ru)
 
 </div>
 
----
+## Projects
 
-<div align="center">
+<a href="https://github.com/Benzilya?tab=repositories">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/projects-mobile.svg">
+    <img src="assets/projects.svg" alt="Four largest public repositories by size, with commit counts and size shares" width="960">
+  </picture>
+</a>
 
-**Открыт к новым QA-проектам · Москва / удалённо**
+*Public repository metrics refresh daily. Rings represent the relative repository size, not skill level.*
 
-</div>
+**[QA Health Monitor](https://github.com/Benzilya/qa-health-monitor)** · Automated smoke checks with real results and historical metrics.
+
+**[Animated Profile SVG Themes](https://github.com/Benzilya/github-profile-svg-themes)** · Five reusable themes, MIT license, [download SVGs](https://github.com/Benzilya/github-profile-svg-themes/tree/main/themes) and [animated vector letters](https://github.com/Benzilya/github-profile-svg-themes/tree/main/letters).
+
+## Stack
+
+- **API & Web:** Postman · Swagger · Chrome DevTools · Charles
+- **Mobile:** Android Studio · iOS / Android testing
+- **Data & workflow:** SQL · Git · GitLab
+- **Automation:** Playwright (developing skills)
+
+## Experience
+
+Commercial QA practice across web, mobile and REST APIs:
+
+- Functional, integration, smoke and regression testing; release verification.
+- Bug localization through network traffic, API responses, logs and database checks.
+- Clear reproduction steps, expected and actual results, test cases and checklists.
+
+## About
+
+QA engineer focused on reliable releases, practical testing and clear defect reporting. I build small public tools and practice automation to improve my everyday QA workflow.
+
+Based in Moscow · Remote-friendly.
