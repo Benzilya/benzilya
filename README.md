@@ -24,7 +24,7 @@
 
 **[QA Health Monitor](https://github.com/Benzilya/qa-health-monitor)** · Automated smoke checks with real results and historical metrics.
 
-**[Animated Profile SVG Themes](https://github.com/Benzilya/github-profile-svg-themes)** · Five reusable themes, MIT license, [download SVGs](https://github.com/Benzilya/github-profile-svg-themes/tree/main/themes) and [animated vector letters](https://github.com/Benzilya/github-profile-svg-themes/tree/main/letters).
+**[Animated Profile SVG Themes](https://github.com/Benzilya/github-profile-svg-themes)** · Six reusable themes, MIT license, [download SVGs](https://github.com/Benzilya/github-profile-svg-themes/tree/main/themes) and [Carbon Ice vector letters](https://github.com/Benzilya/github-profile-svg-themes/tree/main/letters/carbon-ice).
 
 ## Stack
 
