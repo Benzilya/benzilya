@@ -36,7 +36,7 @@ def render(repos,out,rng,theme,owner):
     root.findall("{"+NS+"}text")[-1].text=owner.upper()[:25]
     groups=root.findall("{"+NS+"}g")
     assert len(groups)==4
-    for g,r in zip(groups,repos):
+    for i,(g,r) in enumerate(zip(groups,repos)):
         texts=g.findall("{"+NS+"}text")
         assert len(texts)==7
         name,desc,stack=r["name"],r.get("description") or "Public repository",r.get("language") or "Open source"
@@ -44,7 +44,11 @@ def render(repos,out,rng,theme,owner):
         values=[shorten(r["name"],34),shorten(name,22),shorten(desc,35),shorten(stack,35),f"{r['commits']} {'commit' if r['commits']==1 else 'commits'}  ·  {r['size']/1024:.1f} MiB",f"{share:.0f}%","SIZE SHARE"]
         for el,value in zip(texts,values):el.text=value
         pulse=next(el for el in g if el.get("class")=="pulse")
-        pulse.set("style",f"--period:{rng.uniform(6,12):.2f}s;--delay:{-rng.uniform(0,12):.2f}s;--flicker:{rng.uniform(2,5):.2f}s")
+        if theme=="carbon-ice":
+            periods=(7.1,12.9,17.3,9.7); phases=(-1.7,-9.6,-4.1,-13.7); flicker=(3.9,6.7,8.3,4.7)
+            pulse.set("style",f"--period:{periods[i]}s;--delay:{phases[i]}s;--flicker:{flicker[i]}s;--glimmer:lum-{i}")
+        else:
+            pulse.set("style",f"--period:{rng.uniform(6,12):.2f}s;--delay:{-rng.uniform(0,12):.2f}s;--flicker:{rng.uniform(2,5):.2f}s")
         ring=next(el for el in g if el.get("class")=="ring")
         ring.set("stroke-dasharray",f"{share:.2f} 100")
         ring.set("style",f"--share:{share:.2f}")
@@ -56,6 +60,8 @@ def render(repos,out,rng,theme,owner):
     mobile=copy.deepcopy(root)
     mobile.set("width","502"); mobile.set("height","890"); mobile.set("viewBox","0 0 502 890")
     panel=mobile.find("{"+NS+"}rect"); panel.set("width","500"); panel.set("height","888")
+    for texture in mobile.findall("{"+NS+"}rect"):
+        if texture.get("fill")=="url(#carb)": texture.set("width","500"); texture.set("height","888")
     ambient=mobile.find("{"+NS+"}ellipse"); ambient.set("cx","380"); ambient.set("rx","235")
     labels=mobile.findall("{"+NS+"}text")
     labels[0].text="SELECTED WORK"; labels[0].set("font-size","17")
@@ -76,7 +82,7 @@ def render(repos,out,rng,theme,owner):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--owner",default=os.environ.get("GITHUB_REPOSITORY_OWNER"))
-    parser.add_argument("--theme",choices=["lava","champagne","petrol","midnight","amethyst"],default="lava")
+    parser.add_argument("--theme",choices=["lava","champagne","petrol","midnight","amethyst","carbon-ice"],default="carbon-ice")
     parser.add_argument("--fixture",type=pathlib.Path)
     parser.add_argument("--out",type=pathlib.Path,default=ROOT/"assets/projects.svg")
     args=parser.parse_args()
